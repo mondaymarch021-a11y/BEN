@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สั่งซื้อ DNA เอเลี่ยน | OMNITRIX DNA STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">⬢ OMNITRIX DNA STORE</a>
+    <div class="nav-links">
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">แคตตาล็อกเอเลี่ยน</a>
+      <a href="order.html" class="active">สั่งซื้อ DNA</a>
+      <a href="admin.html">ระบบแอดมิน</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 class="section-title">แบบฟอร์มสั่งซื้อ DNA เอเลี่ยน</h1>
+    <p class="section-subtitle">ตรวจสอบรายการเอเลี่ยนและกรอกข้อมูลผู้ใช้งาน Omnitrix</p>
+
+    <div class="form-card">
+      <form id="orderForm">
+        <div class="form-group">
+          <label for="customerName">ชื่อลูกค้า / ผู้สวมใส่ Omnitrix *</label>
+          <input type="text" id="customerName" placeholder="เช่น เบ็น เท็นนีย์สัน" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">เบอร์โทร / Line ID / ช่องทางติดต่อ *</label>
+          <input type="text" id="contact" placeholder="เช่น 081-234-5678 หรือ Line: @ben10" required>
+        </div>
+
+        <div class="form-group">
+          <label for="items">รายการสินค้า (DNA เอเลี่ยน) *</label>
+          <input type="text" id="items" placeholder="เลือกจากหน้าสินค้า หรือพิมพ์ชื่อเอเลี่ยน" required>
+        </div>
+
+        <div class="form-group">
+          <label for="total">จำนวนเงินรวม (บาท) *</label>
+          <input type="number" id="total" placeholder="0" required>
+        </div>
+
+        <div class="form-group">
+          <label for="note">หมายเหตุเพิ่มเติม</label>
+          <textarea id="note" rows="3" placeholder="เช่น รุ่นของ Omnitrix ที่ใช้งาน (Prototype / Ultimatrix / Omniverse)"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; font-size:1.05rem;">
+          ยืนยันสั่งซื้อ DNA
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 OMNITRIX DNA STORE • Powered by Galvan Tech & Vercel
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
