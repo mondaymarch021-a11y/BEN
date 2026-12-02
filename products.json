@@ -1,0 +1,102 @@
+[
+  {
+    "id": "alien-01",
+    "name": "Heatblast (ฮีทบลาสต์) - DNA Sample",
+    "mood": "fire",
+    "type": "standard",
+    "size": "Standard DNA",
+    "price": 1990,
+    "image": "fire",
+    "description": "เผ่าพันธุ์ไพโรไนต์จากดาวไพรอส ควบคุมและยิงเปลวไฟความร้อนสูงได้ดั่งใจ"
+  },
+  {
+    "id": "alien-02",
+    "name": "Swampfire (สวอมป์ไฟร์) - Ultimate Form",
+    "mood": "fire",
+    "type": "ultimate",
+    "size": "Ultimate DNA",
+    "price": 3490,
+    "image": "fire",
+    "description": "ร่างพัฒนาสายไฟและพืช ปล่อยระเบิดเพลิงสีน้ำเงินและฟื้นฟูร่างกายได้ทันที"
+  },
+  {
+    "id": "alien-03",
+    "name": "Four Arms (โฟร์อาร์มส์) - DNA Sample",
+    "mood": "strength",
+    "type": "standard",
+    "size": "Standard DNA",
+    "price": 2290,
+    "image": "strength",
+    "description": "นักรบสี่แขนเผ่าเตตราแมนด์ พละกำลังมหาศาล สร้างคลื่นกระแทกจากการตบมือ"
+  },
+  {
+    "id": "alien-04",
+    "name": "Humungousaur (ฮิวมังกาซอร์) - Ultimate Form",
+    "mood": "strength",
+    "type": "ultimate",
+    "size": "Ultimate DNA",
+    "price": 3990,
+    "image": "strength",
+    "description": "ไดโนเสาร์ยักษ์จอมพลัง ขยายร่างได้สูงสุด 60 ฟุต พร้อมเกราะหนามและปืนใหญ่ชีวภาพ"
+  },
+  {
+    "id": "alien-05",
+    "name": "XLR8 (เอ็กซ์แอลอาร์เอท) - DNA Sample",
+    "mood": "speed",
+    "type": "standard",
+    "size": "Standard DNA",
+    "price": 2490,
+    "image": "speed",
+    "description": "เอเลี่ยนความเร็วเหนือเสียง เคลื่อนที่เร็วกว่า 500 ไมล์ต่อชั่วโมงจนมองด้วยตาเปล่าไม่ทัน"
+  },
+  {
+    "id": "alien-06",
+    "name": "Jetray (เจ็ทเรย์) - Hyper Speed DNA",
+    "mood": "speed",
+    "type": "standard",
+    "size": "Hyper Speed DNA",
+    "price": 2790,
+    "image": "speed",
+    "description": "เจ้าเวหาความเร็วเหนือแสง บินทะลุชั้นบรรยากาศและยิงเลเซอร์จากดวงตาและหาง"
+  },
+  {
+    "id": "alien-07",
+    "name": "Upgrade (อัปเกรด) - Tech DNA",
+    "mood": "tech",
+    "type": "standard",
+    "size": "Tech DNA",
+    "price": 2990,
+    "image": "tech",
+    "description": "สิ่งมีชีวิตนาโนเทคโนโลยี รวมร่างและอัปเกรดเครื่องจักรทุกชนิดให้ล้ำสมัย"
+  },
+  {
+    "id": "alien-08",
+    "name": "Diamondhead (ไดมอนด์เฮด) - Crystal DNA",
+    "mood": "tech",
+    "type": "standard",
+    "size": "Crystal DNA",
+    "price": 2590,
+    "image": "tech",
+    "description": "ร่างกายผลึกเพชรสุดแกร่ง สะท้อนเลเซอร์และสร้างอาวุธคริสตัลได้ไม่จำกัด"
+  },
+  {
+    "id": "alien-09",
+    "name": "Echo Echo (เอคโค่ เอคโค่) - Ultimate Form",
+    "mood": "tech",
+    "type": "ultimate",
+    "size": "Ultimate DNA",
+    "price": 3590,
+    "image": "tech",
+    "description": "ร่างอัลติเมทพลังคลื่นเสียงโซนิค แยกร่างและปล่อยคลื่นทำลายล้างรอบทิศทาง"
+  },
+  {
+    "id": "alien-10",
+    "name": "Alien X (เอเลี่ยนเอ็กซ์) - Celestialsapien",
+    "mood": "tech",
+    "type": "cosmic",
+    "size": "Cosmic Tier DNA",
+    "price": 9990,
+    "image": "tech",
+    "description": "เอเลี่ยนระดับจักรวาล เปลี่ยนแปลงความเป็นจริงและควบคุมมิติเวลาได้ทุกอย่าง"
+  }
+]
