@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบแอดมิน | OMNITRIX DNA STORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">⬢ OMNITRIX DNA STORE</a>
+    <div class="nav-links">
+      <a href="index.html">หน้าแรก</a>
+      <a href="product.html">แคตตาล็อกเอเลี่ยน</a>
+      <a href="order.html">สั่งซื้อ DNA</a>
+      <a href="admin.html" class="active">ระบบแอดมิน</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 class="section-title">รายการคำสั่งซื้อ DNA ทั้งหมด</h1>
+    <p class="section-subtitle">ข้อมูลคำสั่งซื้อที่บันทึกในระบบ (เรียงจากรายการล่าสุดขึ้นก่อน)</p>
+
+    <div class="table-wrapper">
+      <table id="ordersTable">
+        <thead>
+          <tr>
+            <th>วันเวลา</th>
+            <th>ชื่อลูกค้า</th>
+            <th>เบอร์โทร/Line</th>
+            <th>รายการสินค้า</th>
+            <th>จำนวนเงินรวม</th>
+            <th>หมายเหตุ</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 OMNITRIX DNA STORE • Powered by Galvan Tech & Vercel
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
